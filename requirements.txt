@@ -1,0 +1,5 @@
+flask
+numpy
+opencv-python-headless
+# optional: prints a QR code of the page address in the terminal
+# qrcode
